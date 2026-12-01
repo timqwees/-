@@ -4,7 +4,7 @@
   <LongName>ФАВОРИТ-СТРОЙ-СНАБ — поиск по услугам БВЗ</LongName>
   <Description>Поиск по услугам: БВЗ, склады, ангары, АБК, общежития, капремонт, грузоперевозки, спецтехника</Description>
   <Tags>БВЗ ангар склад АБК общежитие капремонт спецтехника грузоперевозки</Tags>
-  <Contact>fss@xn--q1aah.xn--p1acf</Contact>
+  <Contact>fss@фсс.рус</Contact>
   <Url type="text/html" template="https://www.xn--q1aah.xn--p1acf/search?q={searchTerms}"/>
   <Url type="application/opensearchdescription+xml" rel="self" template="https://www.xn--q1aah.xn--p1acf/opensearch.xml"/>
   <Image height="32" width="32" type="image/png">https://www.xn--q1aah.xn--p1acf/public/assets/image/logo/favicon/favicon-32x32.png</Image>
