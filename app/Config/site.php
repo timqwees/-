@@ -99,8 +99,8 @@ return [
 	'phone_display' => '+7 938 018-00-06',
 	// Номера 8-800 вынесены: в конфиге был плейсхолдер «8 800 000 00 00» —
 	// несуществующий номер, который при публикации вводил бы клиентов в заблуждение.
-	'email' => $env('SITE_EMAIL', 'fss@' . FSS_PROD_HOST),
-	'email_puny' => $env('SITE_EMAIL_PUNY', 'fss@' . FSS_PROD_HOST),
+	'email' => $env('SITE_EMAIL', 'fss@фсс.рус'),
+	'email_puny' => $env('SITE_EMAIL_PUNY', 'fss@фсс.рус'),
 	'telegram' => 'https://t.me/fss_rus',
 	// ВКонтакте из контактов убран: вместо него — Яндекс.Карты (площадка, цех, проезд).
 	'yandex_maps' => 'https://yandex.ru/maps/?text=' . rawurlencode('Москва, пер. Большой Спасоглинищевский, д. 9/1 стр. 10, помещ. 1/2, 101000'),
